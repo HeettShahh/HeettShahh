@@ -1,7 +1,7 @@
 <h1 align="center">Hey, I'm Heet Shah 👋</h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=2F81F7&center=true&vCenter=true&width=700&lines=Full+Stack+%2F+Software+Engineer;Applied+Math+%2B+Computer+Science+%40+UAB;Undergraduate Researcher;Data+%26+Research+Analyst;Building+real-time+systems+%26+AI+products" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=2F81F7&center=true&vCenter=true&width=700&lines=Full+Stack+%2F+Software+Engineer;Applied+Math+%2B+Computer+Science+%40+UAB;Undergraduate+Researcher;Data+%26+Research+Analyst;Building+real-time+systems+%26+AI+products" alt="Typing SVG" />
 </p>
 
 <p align="center">
