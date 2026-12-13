@@ -18,6 +18,7 @@ I'm a dual-degree student at the **University of Alabama at Birmingham (UAB)** s
 
 I like building software where **math meets engineering**: real-time systems, computer vision, high-performance C++, and full-stack products people actually use. I enjoy understanding how things work under the hood, from tensor memory layouts to race conditions in a live marketplace.
 
+- 🔬 Undergrad Researcher; Dr. Mark Banaszak Holl Lab. **UAB School of Engineering**
 - 🎓 UAB Dean's List · UAB International Scholarship Recipient
 - 💼 Student Assistant at Dean's Office at **University of Alabama at Birmingham**
 - 🧑‍🏫 Math & Statistics tutor for student-athletes (CRLA certified)
