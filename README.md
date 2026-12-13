@@ -42,6 +42,9 @@ I like building software where **math meets engineering**: real-time systems, co
 
 ## 💼 Experience Highlights
 
+**Undergraduate Research Assistant** · Dr. Mark Banaszak Holl Lab, UAB School of Engineering · *Nov 2026 - Present*
+Built Python image-analysis and segmentation workflows for O-PTIR inhaler microscopy (adapted from MATLAB/Mountains), reproducing all 24 benchmark reference values, improving median particle diameter accuracy (3.58 → 5.35 µm vs. 5.70 µm baseline), and refining hue/saturation classification to reduce unclassified particles.
+
 **Associate Software Engineer** · Kolossos Capital Management & Meridian Creative Group · *Sep 2026*
 Full-stack React/TypeScript apps and REST APIs for financial and creative dashboards; databases and CI/CD across AWS & GCP.
 
