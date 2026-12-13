@@ -23,7 +23,7 @@ I like building software where **math meets engineering**: real-time systems, co
 - 💼 Student Assistant at Dean's Office at **University of Alabama at Birmingham**
 - 🧑‍🏫 Math & Statistics tutor for student-athletes (CRLA certified)
 - 🔭 Currently exploring: quantitative computing, mathematical finance, real-time architectures, and ML systems
-- 📫 Open to internships, full-time/new-grad roles, and interesting collaborations
+- 📫 Open to full-time/new-grad roles, start-ups, entrepreneurship and interesting collaborations
 
 ---
 
